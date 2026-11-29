@@ -1,0 +1,37 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Dataset files
+*.mp4
+*.avi
+*.mov
+*.csv
+*.npy
+*.npz
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Generated outputs
+results/*
+!results/README.md
+
+# Temporary files
+*.log
+.DS_Store
+
+# Secrets and credentials
+.env
+*.pem
