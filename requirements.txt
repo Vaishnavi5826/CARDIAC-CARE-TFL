@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python
+mediapipe
+scipy
+PyWavelets
+matplotlib
+torch
+torchvision
+heartpy
+scikit-learn
